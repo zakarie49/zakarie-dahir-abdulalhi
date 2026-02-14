@@ -1,0 +1,7 @@
+{
+  "name": "SAVEBOOK",
+  "description": "A high-performance image editing and generation platform powered by Gemini 2.5 Flash Image. Upload photos and use natural language to apply professional edits, filters, and creative transformations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
